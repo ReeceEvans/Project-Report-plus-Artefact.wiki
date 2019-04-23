@@ -1,8 +1,9 @@
 Welcome to the Project-Report-plus-Artefact wiki!
 
 # 2	ACRONYMS 
-SPA - Single Page Web Application
-API - Application Programming Interface
+
+* SPA - Single Page Web Application
+* API - Application Programming Interface
  
 # 3	INTRODUCTION 
 This assignment looks to solve the problem that many vegan people have when it comes to eating out, many vegans have issues when going out due to vegan options being limited across many restaurants. To solve this issue is the creation of a website that’ll allow vegans to find all restaurants that they can eat in.
@@ -61,10 +62,10 @@ For the development of my mock up, I chose to follow the agile workflow as this 
 
 The iteration process flow that will be followed is:
 
-* Requirements – this will research the users and looked into the requirements that will be needed for the mock up. 
-* Development – this section will design and develop mock up based on defined requirements
-* Testing – this will test the mock up to ensure that there are no issues.
-* Delivery – upon completion of testing, this will get the mock up ready for release. 
+* Requirements – this will research the users and looked into the requirements that will be needed for the mock-up. 
+* Development – this section will design and develop mock-up based on defined requirements
+* Testing – this will test the mock-up to ensure that there are no issues.
+* Delivery – upon completion of testing, this will get the mock-up ready for release. 
 * Feedback – this section will test and give feedback on the mockup and check whether further requirements are needed if so this will loop back to requirements and the workflow will start again.
 
 ## 5.2	TOOLS
