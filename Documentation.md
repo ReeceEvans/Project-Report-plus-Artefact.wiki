@@ -8,6 +8,10 @@ LINK TO INVISION PROTOTYPE:
 
 https://invis.io/MVRO09S3NWU
 
+All wireframes, personas, and surveys uploaded to the file section.
+
+https://github.com/ReeceEvans/Project-Report-plus-Artefact
+
 # INTRODUCTION 
 
 This assignment looks to solve the problem that many vegan people have when it comes to eating out, many vegans have issues when going out due to vegan options being limited across many restaurants. To solve this issue is the creation of a website that’ll allow vegans to find all restaurants that they can eat in.
