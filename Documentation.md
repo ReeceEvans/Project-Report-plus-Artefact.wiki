@@ -1,5 +1,13 @@
 Welcome to the Project-Report-plus-Artefact wiki!
 
+This repository contains the work done for the assignment 1 web design for industry assignment due on the 23rd of April 2019.
+
+In order to view the prototype, click the link below and it'll take you directly where the prototype is stored.
+
+LINK TO INVISION PROTOTYPE:
+
+https://invis.io/MVRO09S3NWU
+
 # INTRODUCTION 
 
 This assignment looks to solve the problem that many vegan people have when it comes to eating out, many vegans have issues when going out due to vegan options being limited across many restaurants. To solve this issue is the creation of a website that’ll allow vegans to find all restaurants that they can eat in.
