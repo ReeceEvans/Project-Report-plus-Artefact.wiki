@@ -23,9 +23,9 @@ To ensure that the mocks up fonts would be viewable across different browsers pr
 
 When it came to the production of the mock-up, I took the original wireframes that had been designed; I gathered some feedback on these to see what the users thought. A few issues arose:
 
-•	Colours used were not appropriate for the design.
-•	Layout was poor and didn’t allow much information to be displayed 
-•	Confusing navigation 
+* Colours used were not appropriate for the design.
+* Layout was poor and didn’t allow much information to be displayed 
+* Confusing navigation 
 
 Once these issues were sorted and the wireframes were updated again and were now high fidelity, I had a look and feel of how the mockup would be. From here I was able to start my design, I chose to use sketch as the main tool for the creation of the static layout and then use InVision later on to create an interactive feel. 
 First of all, I started with an artboard that was set that it would rescale based on the device that it was being displayed on. This gave me the ability to view the mock-up on both laptop and computer without an issue. Upon adding the different features that I had implemented from the wireframes, I had my main layout. 
